@@ -1,5 +1,5 @@
 <h1 align="left">안녕하세요 🙇🏻‍♀️ Rosa 입니다</h1>
-<h3 align="left">A Korean Nurse in IT company who likes writing.<br>I will soon be able to analyze clinical data.</h3>
+<h3 align="left">A Korean Nurse in IT company who likes writing.<br>My goal is to grow into a leader who bridges clinical practice and product, combining clinical intuition with data-driven thinking.</h3>
 
 - 🔭 I’m currently working on **AI Software company** as a clinical application specialist
 
