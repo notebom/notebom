@@ -29,8 +29,4 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=notebom&theme=vue" alt="Profile Summary Card" width="820" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notebom&layout=compact&theme=vue&hide_border=true&card_width=300" alt="Top Languages" />
-</p>
-
 
